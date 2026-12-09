@@ -3,7 +3,7 @@
 <!-- DIGDEGS_LATEST_RELEASE_START -->
 **[Download the latest DigDEGs release](https://github.com/MJMJ666/DigDEGs/releases/latest)**
 
-Current release: **v1.0.0**, with Practical User Manual **v1.7**. Updates include remembered setup choices, Individual gene stats with CSV loading and identifier review, saved-run comparisons, additional effect summaries, compressed population exports and guarded grouping checks. See the release notes for details.
+Current release: **v1.0.3**, with Practical User Manual **v1.8** (linked references). Automatic exclusions cover recognized sample metadata, SeuratEM analytical parameters, hashtags and ADTs before RNA model fitting; the workspace gene sets remain unchanged.
 <!-- DIGDEGS_LATEST_RELEASE_END -->
 
 
@@ -13,8 +13,8 @@ For data preparation, clustering, visualization, and gene-set scoring in SeqGeq,
 
 ## Install
 
-1. Install SeqGeq and R. Set the plug-ins folder and R location in SeqGeq’s Diagnostics preferences, then install the R packages listed in `DigDEGs_Practical_User_Manual_v1.7.docx`.
-2. Place `DigDEGs_v1.0.0.jar` in your configured SeqGeq plug-ins folder. Keep one installed DigDEGs JAR at a time and store ZIP archives and development folders elsewhere.
+1. Install SeqGeq and R. Set the plug-ins folder and R location in SeqGeq’s Diagnostics preferences, then install the R packages listed in `DigDEGs_Practical_User_Manual_v1.8.docx`.
+2. Place `DigDEGs_v1.0.3.jar` in your configured SeqGeq plug-ins folder. Keep one installed DigDEGs JAR at a time and store ZIP archives and development folders elsewhere.
 3. Restart SeqGeq and open DigDEGs from the **Plugins** menu.
 
 ## Run a comparison
@@ -26,6 +26,6 @@ For data preparation, clustering, visualization, and gene-set scoring in SeqGeq,
 
 ## Documentation and support
 
-- The **DigDEGs Practical User Manual** covers setup, the pairing checks, results files, and saved comparisons.
+- [DigDEGs Practical User Manual v1.8 (Word)](https://github.com/MJMJ666/DigDEGs/releases/download/v1.0.3/DigDEGs_Practical_User_Manual_v1.8.docx) covers setup, pairing checks, automatic feature exclusions, results files, saved comparisons and linked references.
 - The **DigDEGs User Support Handoff** is the starting point for troubleshooting. Include the plug-in version, the comparison step, any exact error message, and the diagnostic report or relevant logs from the results folder.
 - The **DigDEGs Source Handoff** contains implementation and build materials for developers.
