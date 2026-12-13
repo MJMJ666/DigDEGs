@@ -31,3 +31,5 @@ For data preparation, clustering, visualization, and gene-set scoring in SeqGeq,
 - The **DigDEGs Source Handoff** contains implementation and build materials for developers.
 - The **DigDEGs Development Audit** contains implementation and validation records.
 - [Combined Analytical Methods Reference, revision 78 (Word)](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.3/SeuratEM_DigDEGs_Analytical_Methods_Reference_v1_2_11d.docx) and [technical Markdown companion](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.3/SeuratEM_Analytical_Methods_Technical_Reference_v1_2_11.md).
+
+**Plugin source code:** The complete plugin implementation and build materials are provided in the [Source Handoff](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.3/DigDEGs_v1.1.3_SOURCE_HANDOFF.zip). GitHub's automatically generated **Source code (zip)** and **Source code (tar.gz)** archives contain only the tagged repository's README, not the plugin implementation.
