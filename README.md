@@ -13,7 +13,7 @@ For data preparation, clustering, visualization, and gene-set scoring in SeqGeq,
 
 ## Install
 
-1. Install SeqGeq and R. Set the plug-ins folder and R location in SeqGeq’s Diagnostics preferences, then install the R packages listed in `DigDEGs_Practical_User_Manual_v2.0g.docx`.
+1. Install SeqGeq and R. Set the plug-ins folder and R location in SeqGeq’s Diagnostics preferences, then install the R packages listed in `DigDEGs_Practical_User_Manual_v2.0h.docx`.
 2. Place `DigDEGs_v1.1.3.jar` in your configured SeqGeq plug-ins folder. Keep one installed DigDEGs JAR at a time and store ZIP archives and development folders elsewhere.
 3. Restart SeqGeq and open DigDEGs from the **Plugins** menu.
 
@@ -26,10 +26,10 @@ For data preparation, clustering, visualization, and gene-set scoring in SeqGeq,
 
 ## Documentation and support
 
-- [DigDEGs Practical User Manual v2.0g (Word)](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.3/DigDEGs_Practical_User_Manual_v2.0g.docx) covers setup, pairing checks, automatic feature exclusions, results files, saved comparisons, the rationale for paired pseudobulk analysis and linked references.
+- [DigDEGs Practical User Manual v2.0h (Word)](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.3/DigDEGs_Practical_User_Manual_v2.0h.docx) covers setup, pairing checks, automatic feature exclusions, results files, saved comparisons, the rationale for paired pseudobulk analysis and linked references.
 - The **DigDEGs User Support Handoff** is the starting point for troubleshooting. Include the plug-in version, the comparison step, any exact error message, and the diagnostic report or relevant logs from the results folder.
 - The **DigDEGs Source Handoff** contains implementation and build materials for developers.
 - The **DigDEGs Development Audit** contains implementation and validation records.
-- [Combined Analytical Methods Reference, revision 78 (Word)](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.3/SeuratEM_DigDEGs_Analytical_Methods_Reference_v1_2_11d.docx) and [technical Markdown companion](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.3/SeuratEM_Analytical_Methods_Technical_Reference_v1_2_11.md).
+- [Combined Analytical Methods Reference, revision 78 (Word)](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.3/SeuratEM_DigDEGs_Analytical_Methods_Reference_v1_2_11e.docx) and [technical Markdown companion](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.3/SeuratEM_Analytical_Methods_Technical_Reference_v1_2_11.md).
 
 **Plugin source code:** The complete plugin implementation and build materials are provided in the [Source Handoff](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.3/DigDEGs_v1.1.3_SOURCE_HANDOFF.zip). GitHub's automatically generated **Source code (zip)** and **Source code (tar.gz)** archives contain only the tagged repository's README, not the plugin implementation.
