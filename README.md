@@ -3,7 +3,7 @@
 <!-- DIGDEGS_LATEST_RELEASE_START -->
 **[Download the latest DigDEGs release](https://github.com/MJMJ666/DigDEGs/releases/latest)**
 
-Current release: **v1.1.4**, with Practical User Manual **v2.0h**. Long comparison and results-folder paths now wrap inside a compact, resizable completion window; paired pseudobulk analysis is unchanged.
+Current release: **v1.1.4**, with Practical User Manual **v2.0h**. Long comparison and results-folder paths now wrap inside a compact, resizable completion window; paired pseudobulk analysis is unchanged. The shared Analytical Methods references now match revision 80 published with SeuratEM v1.2.17.
 <!-- DIGDEGS_LATEST_RELEASE_END -->
 
 
@@ -29,6 +29,6 @@ For data preparation, clustering, visualization, and gene-set scoring in SeqGeq,
 - [DigDEGs Practical User Manual v2.0h (Word)](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.4/DigDEGs_Practical_User_Manual_v2.0h.docx) covers setup, pairing checks, automatic feature exclusions, results files, saved comparisons, the rationale for paired pseudobulk analysis and linked references.
 - The [DigDEGs User Support Handoff](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.4/DigDEGs_v1.1.4_User_Support_Handoff.zip) is the starting point for troubleshooting. Include the plug-in version, the comparison step, any exact error message, and the diagnostic report or relevant logs from the results folder.
 - The **DigDEGs Development Audit** contains implementation and validation records.
-- [Combined Analytical Methods Reference, revision 79 (Word)](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.4/SeuratEM_DigDEGs_Analytical_Methods_Reference_v1_2_11e.docx) and [technical Markdown companion](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.4/SeuratEM_Analytical_Methods_Technical_Reference_v1_2_11.md).
+- [Combined Analytical Methods Reference, revision 80 (Word)](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.4/SeuratEM_DigDEGs_Analytical_Methods_Reference_v1_2_17.docx) and [technical Markdown companion](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.4/SeuratEM_Analytical_Methods_Technical_Reference_v1_2_17.md).
 
 **Plugin source code:** The complete plugin implementation and build materials are provided in the [Development Audit](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.4/DigDEGs_v1.1.4_Development_Audit.zip). GitHub's automatically generated **Source code (zip)** and **Source code (tar.gz)** archives contain only the tagged repository's README, not the plugin implementation.
