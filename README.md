@@ -3,7 +3,8 @@
 <!-- DIGDEGS_LATEST_RELEASE_START -->
 **[Download the latest DigDEGs release](https://github.com/MJMJ666/DigDEGs/releases/latest)**
 
-Current release: **v1.1.4**, with Practical User Manual **v2.0h**. Long comparison and results-folder paths now wrap inside a compact, resizable completion window; paired pseudobulk analysis is unchanged. The shared Analytical Methods references now match revision 80 published with SeuratEM v1.2.17.
+Current release: **v1.1.4**, with Practical User Manual **v2.0i**. Long comparison and results-folder paths now wrap inside a compact, resizable completion window; paired pseudobulk analysis is unchanged. The shared Analytical Methods references now match revision 80 published with SeuratEM v1.2.17.
+The current User Support Handoff contains only current user documentation; superseded documentation is retained in the Development Audit.
 <!-- DIGDEGS_LATEST_RELEASE_END -->
 
 
@@ -13,7 +14,7 @@ For data preparation, clustering, visualization, and gene-set scoring in SeqGeq,
 
 ## Install
 
-1. Install SeqGeq and R. Set the plug-ins folder and R location in SeqGeq’s Diagnostics preferences, then install the R packages listed in `DigDEGs_Practical_User_Manual_v2.0h.docx`.
+1. Install SeqGeq and R. Set the plug-ins folder and R location in SeqGeq’s Diagnostics preferences, then install the R packages listed in `DigDEGs_Practical_User_Manual_v2.0i.docx`.
 2. Place `DigDEGs_v1.1.4.jar` in your configured SeqGeq plug-ins folder. Keep one installed DigDEGs JAR at a time and store ZIP archives and development folders elsewhere.
 3. Restart SeqGeq and open DigDEGs from the **Plugins** menu.
 
@@ -26,7 +27,7 @@ For data preparation, clustering, visualization, and gene-set scoring in SeqGeq,
 
 ## Documentation and support
 
-- [DigDEGs Practical User Manual v2.0h (Word)](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.4/DigDEGs_Practical_User_Manual_v2.0h.docx) covers setup, pairing checks, automatic feature exclusions, results files, saved comparisons, the rationale for paired pseudobulk analysis and linked references.
+- [DigDEGs Practical User Manual v2.0i (Word)](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.4/DigDEGs_Practical_User_Manual_v2.0i.docx) covers setup, pairing checks, automatic feature exclusions, results files, saved comparisons, the rationale for paired pseudobulk analysis and linked references.
 - The [DigDEGs User Support Handoff](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.4/DigDEGs_v1.1.4_User_Support_Handoff.zip) is the starting point for troubleshooting. Include the plug-in version, the comparison step, any exact error message, and the diagnostic report or relevant logs from the results folder.
 - The **DigDEGs Development Audit** contains implementation and validation records.
 - [Combined Analytical Methods Reference, revision 80 (Word)](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.4/SeuratEM_DigDEGs_Analytical_Methods_Reference_v1_2_17.docx) and [technical Markdown companion](https://github.com/MJMJ666/DigDEGs/releases/download/v1.1.4/SeuratEM_Analytical_Methods_Technical_Reference_v1_2_17.md).
